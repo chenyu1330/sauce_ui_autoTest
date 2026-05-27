@@ -1,0 +1,23 @@
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# pytest 缓存
+.pytest_cache/
+
+# Allure 报告（生成产物，不提交）
+reports/
+
+# 日志（运行时生成）
+logs/*.log
+
+# 截图（运行时生成）
+screenshots/*.png

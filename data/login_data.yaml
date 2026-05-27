@@ -1,0 +1,30 @@
+fail_cases:
+  - id: "wrong_password"
+    title: "密码错误"
+    username: "standard_user"
+    password: "wrong_password"
+    expected_error: "do not match"
+
+  - id: "locked_user"
+    title: "账号被锁定"
+    username: "locked_out_user"
+    password: "secret_sauce"
+    expected_error: "locked out"
+
+  - id: "empty_username"
+    title: "用户名为空"
+    username: ""
+    password: "secret_sauce"
+    expected_error: "Username is required"
+
+  - id: "empty_password"
+    title: "密码为空"
+    username: "standard_user"
+    password: ""
+    expected_error: "Password is required"
+
+  - id: "both_empty"
+    title: "用户名和密码均为空"
+    username: ""
+    password: ""
+    expected_error: "Username is required"
